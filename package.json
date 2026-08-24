@@ -1,0 +1,34 @@
+{
+  "name": "studio-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Studio sản xuất video ngắn giới thiệu trường, khoa, sản phẩm, doanh nghiệp",
+  "scripts": {
+    "dev": "next dev -p 4400",
+    "build": "next build",
+    "start": "next start -p 4400",
+    "studio": "remotion studio src/remotion/index.ts",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.115.0",
+    "@remotion/bundler": "^4.0.501",
+    "@remotion/cli": "^4.0.501",
+    "@remotion/google-fonts": "^4.0.501",
+    "@remotion/player": "^4.0.501",
+    "@remotion/renderer": "^4.0.501",
+    "next": "^15.5.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.501",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.0"
+  }
+}
